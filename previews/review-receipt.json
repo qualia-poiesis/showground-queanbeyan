@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 286208,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-queanbeyan\\dist\\showground-queanbeyan.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-queanbeyan/dist/showground-queanbeyan.10d",
     "sha256": "e4559e83d1c3b168b9bc1dd6aed41ea8e91b6b230cd58117873d461fa21f588a"
   },
   "textures": {
