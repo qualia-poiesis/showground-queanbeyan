@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 925440,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-queanbeyan\\dist\\showground-queanbeyan.10d",
+    "path": "showground-queanbeyan/dist/showground-queanbeyan.10d",
     "sha256": "dfe50ce0e55b521c70613a0516f2be90642414f80a87bc9f4938f17cea3be44f"
   },
   "textures": {
     "asset_key": "outputs/showground-queanbeyan.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-queanbeyan\\dist\\showground-queanbeyan.hmc",
+    "hmc_path": "showground-queanbeyan/dist/showground-queanbeyan.hmc",
     "hmc_sha256": "efd34069d83856ac691f289e981ddf3c98e714a5fb4257fc077e633ee96a6a19",
     "requested": 0,
     "resident": 0
